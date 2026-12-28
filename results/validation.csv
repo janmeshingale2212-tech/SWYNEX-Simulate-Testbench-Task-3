@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (16 practice rows),"16 file cases match, Errors=0, RESULT: PASS","16 file cases matched, Errors=0, RESULT: PASS",PASS,results/log-practice-data.txt
+T02,Missing or empty input (blank input_a),"Row rejected, RESULT: FAIL","Line 2 REJECTED, RESULT: FAIL",PASS,results/log-synthetic-missing.txt
+T03,Constraint violation (input_a = 2),"Row rejected, RESULT: FAIL","Line 2 REJECTED, RESULT: FAIL",PASS,results/log-synthetic-invalid.txt
+T04,Empty file (header only),"No valid cases, RESULT: FAIL","No valid cases, RESULT: FAIL",PASS,results/log-synthetic-empty.txt
+T05,Deliberately wrong expected value,"Mismatch reported, RESULT: FAIL","W01 expected=0 observed=1 FAIL, RESULT: FAIL",PASS,results/log-synthetic-wrong-expected.txt
+T06,Synchronous reset and enable timing (S1-S6),Output changes only on rising edge,All six checks passed,PASS,results/log-practice-data.txt

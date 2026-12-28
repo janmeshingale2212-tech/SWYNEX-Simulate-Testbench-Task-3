@@ -1,0 +1,15 @@
+VCD info: dumpfile waves.vcd opened for output.
+Data file: data/synthetic-wrong-expected.csv
+--- Part 1: file-driven cases ---
+W01 reset=0 enable=1 a=1 b=1
+W01 expected=0 observed=1 FAIL
+--- Part 2: timing behaviour ---
+S1 set output high expected=1 observed=1 PASS
+S2 reset before edge, no change expected=1 observed=1 PASS
+S3 reset applied on edge expected=0 observed=0 PASS
+S4 recovers after reset expected=1 observed=1 PASS
+S5 enable low before edge, no change expected=1 observed=1 PASS
+S6 enable low clears on edge expected=0 observed=0 PASS
+File cases=1 Rejected=0 Total checks=7 Errors=1
+RESULT: FAIL
+tb/tb_controller.v:85: $finish called at 56 (1ns)
