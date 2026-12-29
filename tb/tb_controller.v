@@ -41,7 +41,7 @@ module tb_controller;
     initial begin
         $dumpfile("waves.vcd");
         $dumpvars(0, tb_controller);
-      if (!$value$plusargs("DATA=%s", file)) file = "data/practice-data.csv";
+        if (!$value$plusargs("DATA=%s", file)) file = "practice-data.csv";
         fd = $fopen(file, "r");
         if (fd == 0) begin $display("RESULT: FAIL (cannot open %0s)", file); $finish; end
         $display("Data file: %0s", file);
